@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Srijan Mishra</title>
-<meta name="description" content="Srijan Mishra. Maths student at SVNIT Surat, Head of Quant Engineering at Noether Meridian. Quant research, validation and sports analytics.">
+<meta name="description" content="Srijan Mishra. Maths student at SVNIT Surat, Quant Engineer at Noether Meridian. Quant research, validation and sports analytics.">
 <meta name="author" content="Srijan Mishra">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Srijan Mishra">
-<meta property="og:description" content="Maths student at SVNIT Surat. Head of Quant Engineering at Noether Meridian. Quant research, validation and sports analytics.">
+<meta property="og:description" content="Maths student at SVNIT Surat. Quant Engineer at Noether Meridian. Quant research, validation and sports analytics.">
 <meta property="og:url" content="https://srijanm-149.github.io/">
 <meta property="og:site_name" content="Srijan Mishra">
 <meta property="og:image" content="https://srijanm-149.github.io/img/og.png">
@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="Srijan Mishra · Quant research and sports analytics">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Srijan Mishra">
-<meta name="twitter:description" content="Maths student at SVNIT Surat. Head of Quant Engineering at Noether Meridian.">
+<meta name="twitter:description" content="Maths student at SVNIT Surat. Quant Engineer at Noether Meridian.">
 <meta name="twitter:image" content="https://srijanm-149.github.io/img/og.png">
 <link rel="canonical" href="https://srijanm-149.github.io/">
 <meta name="robots" content="index, follow">
@@ -29,7 +29,7 @@
   "name": "Srijan Mishra",
   "url": "https://srijanm-149.github.io/",
   "image": "https://srijanm-149.github.io/img/og.png",
-  "jobTitle": "Head of Quant Engineering",
+  "jobTitle": "Quant Engineer",
   "worksFor": { "@type": "Organization", "name": "Noether Meridian", "url": "https://noethermeridian.com/" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Sardar Vallabhbhai National Institute of Technology, Surat" },
   "address": { "@type": "PostalAddress", "addressLocality": "Vadodara", "addressCountry": "IN" },
@@ -49,6 +49,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css?v=27">
+<link rel="stylesheet" href="assets/figs.css?v=1">
 <script>
   try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
 </script>
@@ -114,7 +115,7 @@
     <p class="role">Quant research · Sports analytics</p>
 
     <ul class="facts">
-      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2"/></svg><span>Head of Quant Engineering, <a href="https://noethermeridian.com/">Noether Meridian</a></span></li>
+      <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5h6v2"/></svg><span>Quant Engineer, <a href="https://noethermeridian.com/">Noether Meridian</a></span></li>
       <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg><span>Integrated M.Sc. Mathematics, SVNIT Surat</span></li>
       <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Vadodara, India</span></li>
     </ul>
@@ -140,7 +141,7 @@
     <div class="intro">
       <p>Hey, I'm Srijan. I'm a maths student at SVNIT Surat, and pretty much all my interest lies in
         quant and sports analytics.</p>
-      <p>Right now I'm Head of Quant Engineering at
+      <p>Right now I'm a Quant Engineer at
         <a href="https://noethermeridian.com/">Noether Meridian</a>. A big part of the job is being the
         person who asks "are we sure?" Is the pricing code actually right? Does the backtest still look
         good once you count all the ideas that didn't work? Can someone else rerun it and get the same
@@ -156,6 +157,7 @@
         on the maths I'm reading, partly so people can go through some simple maths (good luck 🙂) and
         partly to keep my LaTeX practice consistent. And I've finally started
         <a href="https://leetcode.com/u/Srijan_Q/">LeetCode</a>. Again. 😕</p>
+      <p>Lately I'm studying statistical learning at the level of ESL and ISL, and computer vision, so I can track players and the ball from match video.</p>
     </div>
 
     <section id="papers">
@@ -174,6 +176,11 @@
           5% target.</p>
       </div>
 
+      <figure class="fig">
+        <canvas id="noise" role="img" aria-label="Break statistics on 24 simulated days with no break, each with its highest point marked"></canvas>
+        <figcaption>24 simulated days with no break in them, and a break test run along each one. The red dot is each day's best-looking break. <button type="button" class="act" id="noise-new">Simulate new days</button></figcaption>
+      </figure>
+
       <div class="paper">
         <div class="t"><a href="https://github.com/Alpha-Stochastic-Research/asr-quant/blob/main/paper/ASRQuant_paper.pdf">Quantitative Research Under Real-World Constraints</a></div>
         <div class="by">A. K. Touré, <b>S. Mishra</b> · Release paper for ASRQuant 1.3.0, Sep 2026</div>
@@ -190,12 +197,12 @@
       <h2>Work</h2>
       <div class="entry">
         <div class="entry-head">
-          <h3><a href="https://noethermeridian.com/">Noether Meridian</a> <span class="h3-note">(founding member, Non-Executive Director)</span></h3>
+          <h3><a href="https://noethermeridian.com/">Noether Meridian</a> <span class="h3-note">(founding member)</span></h3>
           <span class="date">2026 – now</span>
         </div>
-        <p class="sub">Head of Quant Engineering, Alpha Stochastic Research (the firm's research lab) · remote</p>
+        <p class="sub">Quant Engineer, Alpha Stochastic Research (the firm's research lab) · remote</p>
         <ul>
-          <li>I lead the independent validation and benchmarking of
+          <li>I led the independent validation and benchmarking of
             <a href="https://github.com/Alpha-Stochastic-Research/asr-quant">ASRQuant 1.3.0</a>
             (<a href="https://pypi.org/project/asrquant/">PyPI</a>), the lab's open-source Python library
             for quant research. It has 84 modules and 258 public functions and classes, covering curves,
@@ -211,11 +218,6 @@
             Check, SPA), reproduced and triaged bugs, and wrote regression tests for them.</li>
           <li>The release shipped with 336 passing tests across 36 modules, all 84 modules importing
             cleanly, and a passing 116-symbol stable API contract.</li>
-          <li>I also work on <a href="https://www.asr-lab.online/qforge/">QForge</a>, the firm's
-            proprietary C++20 engine for turning validated research into strategies. It takes an agreed
-            strategy spec, implements it, runs it through deterministic replay and simulation with risk
-            constraints, and produces evidence that can be reviewed independently before anything is
-            delivered.</li>
         </ul>
       </div>
     </section>
@@ -411,15 +413,74 @@
 
       <div class="entry">
         <div class="entry-head">
+          <h3>ζ Zeta <span class="h3-note">(Noether Meridian)</span></h3>
+          <span class="date">Oct 2026 – now</span>
+        </div>
+        <p class="sub">C++20, Rust, browser UI</p>
+        <p>Zeta is Noether Meridian's liquidity decision engine and terminal. A treasury or portfolio
+          team gives it their positions, the payments they have to make on fixed dates, and the sales
+          they could make through dealers. Zeta works out which sales to make, and when, so that every
+          payment is funded at the lowest worst-case cost. I built release candidate 2 end to end.</p>
+        <ul>
+          <li>All the financial logic is in C++20. A Rust layer starts and supervises the engine, and
+            a browser UI sits on top.</li>
+          <li>It can return a conditional policy instead of a fixed list of trades: a rule that waits
+            for a signal that will be observable before the trade, and uses only information that is
+            actually available in time.</li>
+          <li>Cash floors, protected holdings, dealer capacity and risk-score targets are hard
+            constraints, not penalties. If no plan meets them, Zeta says so and releases nothing.</li>
+          <li>The search over the candidate sales is exact, with a node budget. If the budget runs out,
+            the result is labelled work-limited and is never called optimal.</li>
+          <li>It comes with a build and acceptance pipeline and dated verification evidence, so every
+            result can be checked again later. It is research software: not in production, and not
+            calibrated to live markets.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <div class="entry-head">
           <h3>PremierLock</h3>
           <span class="date">in progress</span>
         </div>
         <p class="sub">Python, pandas, scikit-learn, XGBoost, PuLP</p>
-        <p>A Premier League forecasting engine. A Dixon–Coles goal model and Monte Carlo season
-          simulation give title, top-four and relegation odds. It also compares goals and points with
-          xG and xPts to spot teams due to regress, forecasts transfer values, and has an FPL optimiser
-          written as a mixed-integer program. Forecasts are backtested walk-forward against bookmaker
-          odds.</p>
+        <p>A Premier League prediction engine, evaluated honestly against the betting market.</p>
+        <ul>
+          <li>A blend of Dixon–Coles-style match models closes 89% of the gap to bookmakers' closing
+            lines.</li>
+          <li>A Monte Carlo season simulator gives title, top-four and relegation odds.</li>
+          <li>xG and xPts regression flags cut points-forecast error by 29%, and player projections
+            have 9.8% lower error than form baselines.</li>
+          <li>The FPL optimiser is a mixed-integer program that gains 10.6 points per gameweek over
+            picking on form. It also values transfers.</li>
+        </ul>
+      </div>
+
+      <figure class="fig match">
+        <div class="plane">
+          <div class="xs" aria-hidden="true"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+          <div class="ys" aria-hidden="true"><span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></div>
+          <div class="grid"><div id="cells" role="img" aria-label="Scoreline probabilities"></div>
+            <div id="ball" aria-hidden="true"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="18"/><path class="f" d="m20 12.5 7.1 5.2-2.7 8.4h-8.8l-2.7-8.4z"/><path d="M20 12.5V2.4M27.1 17.7l9.8-3.4M24.4 26.1l6 8.2M15.6 26.1l-6 8.2M12.9 17.7l-9.8-3.4"/></svg></div></div>
+        </div>
+        <div>
+          <dl class="odds"><dt>Home win</dt><dd id="p-h"></dd><dt>Draw</dt><dd id="p-d"></dd><dt>Away win</dt><dd id="p-a"></dd></dl>
+          <div class="sliders">
+            <label>Home expected goals <output id="lh-out"></output><input id="lh" type="range" min="0.2" max="4.5" step="0.05" value="1.6"></label>
+            <label>Away expected goals <output id="la-out"></output><input id="la" type="range" min="0.2" max="4.5" step="0.05" value="1.2"></label>
+          </div>
+        </div>
+        <figcaption>Scoreline probabilities from a Dixon–Coles goal model (rows: home goals, columns: away goals). Drag the ball to set the expected goals. This is a demo of the method, not a PremierLock forecast. <button type="button" class="act" id="sim">Simulate 10,000 matches</button> <span id="sim-out" role="status"></span></figcaption>
+      </figure>
+
+      <div class="entry">
+        <div class="entry-head">
+          <h3>GammaDesk</h3>
+          <span class="date">planning</span>
+        </div>
+        <p class="sub">Python, CBOE option chains</p>
+        <p>Designed, not built yet. It will estimate dealer gamma and delta exposure from CBOE option
+          chains and find the gamma flip, then run a pre-registered block-bootstrap test of whether the
+          gamma regime predicts the next session. There are no results yet.</p>
       </div>
 
       <div class="entry">
@@ -465,11 +526,9 @@
       </div>
       <div class="entry">
         <div class="entry-head">
-          <h3>Certifications</h3>
+          <h3>Courses</h3>
         </div>
         <ul>
-          <li><a href="https://corporatefinanceinstitute.com/certifications/financial-modeling-valuation-analyst-fmva-program/">FMVA</a>,
-            Corporate Finance Institute (in progress since 2025)</li>
           <li><a href="https://www.coursera.org/specializations/finance-quantitative-modeling-analysts">Finance &amp; Quantitative Modeling for Analysts</a>,
             UPenn on Coursera (2025)</li>
         </ul>
@@ -489,6 +548,8 @@
           backtest validation, LP/MILP</dd>
         <dt>Tools</dt>
         <dd>Git, Linux, Jupyter, VS Code</dd>
+        <dt>Learning</dt>
+        <dd>Statistical learning (ESL/ISL), computer vision for player and ball tracking</dd>
       </dl>
     </section>
 
@@ -522,7 +583,7 @@
       <p class="visits" id="visits" hidden>You are the <b id="v-n"></b> visitor</p>
     </div>
 
-    <footer>Last updated October 2026.</footer>
+    <footer>Last updated December 2026.</footer>
   </main>
 </div>
 <script>
@@ -594,5 +655,7 @@
     setTimeout(hide, 3000);
   })();
 </script>
+<script src="assets/model.js" defer></script>
+<script src="assets/figs.js?v=1" defer></script>
 </body>
 </html>
